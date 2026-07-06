@@ -1,0 +1,32 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+button{
+    background-color: red;
+    font-size: 20px;
+    border-radius: 8px;
+    border-width: 2.5px;
+    box-shadow: 100px;
+}
+
+form{
+    background-color: whitesmoke;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 50vh;
+    width: 80vh;
+    font-size: 24px;
+    border: bold;
+}
+
+h1{
+    color: rgb(54, 54, 219);
+}
+
+#textBox{
+    font-size: 20px;
+    text-align: center;
+}
